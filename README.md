@@ -1,6 +1,6 @@
 # From raw data to real answers.
 
-**Prasad Patil · Data Analyst · MS Applied Data Science · Syracuse University · GPA 3.9 · May 2026**  
+**Prasad Patil · Analytics & Data Engineer · MS Applied Data Science · Syracuse University · GPA 3.9 · May 2026**  
 Authorized to work in the US — OPT EAD June 2026–2027 · STEM extension eligible to June 2029
 
 ---
