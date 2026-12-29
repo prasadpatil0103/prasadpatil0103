@@ -12,7 +12,10 @@
 </p>
 
 <p align="center">
-  <img src="assets/analytics-flow.gif" width="760" alt="Animated diagram showing raw data being organized and turned into a bar chart">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/analytics-flow.gif">
+    <img src="assets/analytics-flow-light.gif" width="760" alt="Animated diagram showing raw data being organized and turned into a bar chart">
+  </picture>
 </p>
 
 I use SQL, Python, and Power BI to investigate performance, quantify risk, and help teams decide where to act. My work spans banking, manufacturing, and university research.
