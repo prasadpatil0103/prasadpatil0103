@@ -13,8 +13,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/analytics-flow.gif">
-    <img src="assets/analytics-flow-light.gif" width="760" alt="Animated diagram showing raw data being organized and turned into a bar chart">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/analytics-flow-light.gif">
+    <img src="assets/analytics-flow.gif" width="760" alt="Animated diagram showing raw data being organized and turned into a bar chart">
   </picture>
 </p>
 
